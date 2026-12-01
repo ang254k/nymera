@@ -23,7 +23,25 @@
 
 ## Screenshots
 
->
+A few screenshots showcasing Nymera's interface and some of its main features.
+
+### Home Feed (English)
+
+The home feed in English, where logged-in users can browse and share their dreams.
+
+<img width="1857" height="850" alt="image" src="https://github.com/user-attachments/assets/11378aaf-9f45-4a3d-b77b-7796d3847ed3" />
+
+### User Profile (Spanish)
+
+A user's profile page displaying the interface in Spanish.
+
+<img width="1742" height="846" alt="image" src="https://github.com/user-attachments/assets/daa83254-7939-40b5-b785-6bcccd29e4ed" />
+
+### Dream Translation
+
+An example of a dream written in English while browsing the platform in Spanish, showing the available translation option.
+
+<img width="966" height="420" alt="image" src="https://github.com/user-attachments/assets/704a4058-f09e-487c-9a62-8f19d7311d21" />
 
 ---
 
