@@ -41,7 +41,7 @@ Nymera is structured as a decoupled monorepo with a **React SPA** frontend and a
 - **Framework:** Python 3.12, FastAPI, Uvicorn, Pydantic
 - **Database:** PostgreSQL with custom SQL-backed repositories
 - **Auth & Security:** PyJWT (`httpOnly` cookies), Passlib (`bcrypt`), `slowapi`, Cloudflare Turnstile
-- **Integrations:** Cloudinary + Pillow (media), Resend / Brevo (transactional emails), LibreTranslate (translations)
+- **Integrations:** Cloudinary + Pillow (media), Brevo (transactional emails), LibreTranslate (translations)
 - **Testing:** `pytest` with mocked service and repository layers
 - **Deployment:** Dockerized container hosted on Render
 
@@ -214,6 +214,16 @@ pytest
 ```
 
 ---
+
+## Roadmap
+
+Planned features and upcoming improvements for Nymera:
+
+- **Dream Sharing:** Native share button on dream posts for easy external link sharing and social previews.
+- **User Handles (`@username`):** Migrate user profile identifiers and display formats to `@username` handles.
+- **Flexible Authentication:** Support logging in with either `@username` or email address.
+- **Comment Mentions:** Tag other users via `@username` inside comments with integrated notification triggers.
+- **Dream Activity Heatmap:** Interactive visual calendar on user profiles tracking dream logging streaks and frequency over time.
 
 ## License
 
